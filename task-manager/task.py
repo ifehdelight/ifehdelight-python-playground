@@ -28,8 +28,15 @@ while True:
         
         for task in tasks:
             if task["name"] == name:
-                tasks.remove(name)
+                tasks.remove(task)
                 print("Task deleted.")
                 break
         else:
             print("Task not found.")
+    
+    if choice == "3":
+        if not tasks:
+            print("No task found.")
+        else:
+            for i, task in enumerate(tasks, 1):
+                 print(f"{i}: {task['name']} - {task['additionals']} ")
