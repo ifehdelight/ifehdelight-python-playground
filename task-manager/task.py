@@ -1,0 +1,35 @@
+#Build: A task manager.
+#Add tasks.
+#Delete tasks.
+#Display tasks.
+#Save tasks to a file.
+
+tasks = []
+
+while True:
+    print("\n===TASK MANAGER===")
+    
+    print("\n1. Add Task.")
+    print("2. Delete Task")
+    print("3. View Tasks")
+    print("4. Save Task to a file")
+    print("5. Exit")
+    
+    choice = input("\nEnter an option: ")
+    
+    if choice == "1":
+        name = input("Enter task name: ")
+        additionals = input("Enter additonal details of the task: ")
+        tasks.append({"name": name, "additionals": additionals})
+        print("Task added Successfully.")
+        
+    if choice == "2":
+        name = input("Enter name of task to delete: ")
+        
+        for task in tasks:
+            if task["name"] == name:
+                tasks.remove(name)
+                print("Task deleted.")
+                break
+        else:
+            print("Task not found.")
