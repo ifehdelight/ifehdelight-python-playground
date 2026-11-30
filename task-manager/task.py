@@ -46,7 +46,7 @@ while True:
      if tasks:
          for task in tasks:
                   file.write(f"{task['name']} - {task['additionals']} \n")
-                  
+         print("Tasks saved successfully.")
      else:
           print("Nothing to save")
      
