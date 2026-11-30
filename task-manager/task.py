@@ -23,7 +23,7 @@ while True:
         tasks.append({"name": name, "additionals": additionals})
         print("Task added Successfully.")
         
-    if choice == "2":
+    elif choice == "2":
         name = input("Enter name of task to delete: ")
         
         for task in tasks:
@@ -34,9 +34,17 @@ while True:
         else:
             print("Task not found.")
     
-    if choice == "3":
+    elif choice == "3":
         if not tasks:
             print("No task found.")
         else:
             for i, task in enumerate(tasks, 1):
                  print(f"{i}: {task['name']} - {task['additionals']} ")
+     
+    elif choice == "5":
+       break
+     
+    else:
+         print("Invalid option")
+ 
+         
