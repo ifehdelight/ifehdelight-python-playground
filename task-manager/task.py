@@ -40,8 +40,18 @@ while True:
         else:
             for i, task in enumerate(tasks, 1):
                  print(f"{i}: {task['name']} - {task['additionals']} ")
+                 
+    elif choice == "4":
+     file = open('task.txt', 'w')
+     if tasks:
+         for task in tasks:
+                  file.write(f"{task['name']} - {task['additionals']} \n")
+                  
+     else:
+          print("Nothing to save")
      
     elif choice == "5":
+       print("Goodbye")
        break
      
     else:
