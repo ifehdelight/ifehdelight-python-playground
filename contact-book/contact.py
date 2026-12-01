@@ -30,3 +30,10 @@ while True:
             
             print("Contact added.")
         add_contact()
+    
+    if choice == "2":
+        if not contacts:
+            print("No contact found.")
+        else:
+            for contact in contacts:
+                print(f"{contact['name']} - {contact['phone']}")
