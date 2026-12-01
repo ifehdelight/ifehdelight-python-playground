@@ -3,16 +3,9 @@
 #Search for a contact by name.
   # ===== CONTACT BOOK =====
 
-#1. Add Contact
-#2. View Contacts
-#3. Search Contact
-#4. Update Contact
-#5. Delete Contact
-#6. Exit
 
-#Choose an option:
 
-contact = []
+contacts = []
 
 while True:
     print("===== CONTACT BOOK =====")
@@ -29,6 +22,10 @@ while True:
         def add_contact():
             name = input("Enter contact name: ")
             phone = input("Enter contact phone number: ")
+            for contact in contacts:
+                if contact["phone"] == phone:
+                    print("Number already exists")
+                    return
             contacts.append({"name": name, "phone": phone})
             
             print("Contact added.")
