@@ -38,8 +38,18 @@ while True:
         if not tasks:
             print("No task found.")
         else:
-            for i, task in enumerate(tasks, 1):
-                 print(f"{i}: {task['name']} - {task['additionals']} ")
+            names = [
+                f"{i}: {task['name']} -        {task['additionals']}"
+                for i, task in enumerate(tasks, 1)
+            ]
+
+            for item in names:
+                print(item)
+       # if not tasks:
+            #print("No task found.")
+       # else:
+            #for i, task in enumerate(tasks, 1):
+                 #print(f"{i}: {task['name']} - {task['additionals']} ")
                  
     elif choice == "4":
      file = open('task.txt', 'w')
