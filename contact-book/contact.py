@@ -1,3 +1,35 @@
 #Add, view, edit and delete contacts.
 #Store contacts in JSON.
 #Search for a contact by name.
+  # ===== CONTACT BOOK =====
+
+#1. Add Contact
+#2. View Contacts
+#3. Search Contact
+#4. Update Contact
+#5. Delete Contact
+#6. Exit
+
+#Choose an option:
+
+contact = []
+
+while True:
+    print("===== CONTACT BOOK =====")
+    print("\n1. Add contact")
+    print("2. View Contacts")
+    print("3. Search Contact")
+    print("4. Update Contact")
+    print("5. Delete Contact")
+    print("6. Exit")
+    
+    choice = input("\nChoose an option: ")
+    
+    if choice == "1":
+        def add_contact():
+            name = input("Enter contact name: ")
+            phone = input("Enter contact phone number: ")
+            contacts.append({"name": name, "phone": phone})
+            
+            print("Contact added.")
+        add_contact()
