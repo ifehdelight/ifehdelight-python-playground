@@ -39,13 +39,39 @@ while True:
                 print(f"{contact['name']} - {contact['phone']}")
                 
     if choice == "3":
-        name = input("Search a contact by name: ")
-        found = False
-        for contact in contacts:
+        print("\n1. Search by name")
+        print("2. Search by contact")
+        s_choice = input("Choose an option to search: ")
+        if s_choice == "1":
+            name = input("Search a contact by name: ")
+            found = False
+            for contact in contacts:
+                if contact["name"].lower() == name.lower():
+                    print(f"Name: {contact['name']}, Phone: {contact['phone']}")
+                    found = True
+                    break
+                    
+            if not found:
+                print("Contact not found. Search by phone no instead")
+        
+        if s_choice == "2":
+            phone = input("Search a contact by phone: ")
+            found = False
+            for contact in contacts:
+                if contact["phone"] == phone:
+                    print(f"Name: {contact['name']}, Phone: {contact['phone']}")
+                    found = True
+                    break
+                
+                    if not found:
+                        print("Contact not found")
+       # name = input("Search a contact by name: ")
+     #   found = False
+        #for contact in contacts:
             
-            if contact["name"].lower() == name.lower():
-                print(f"Name: {contact['name']}")
-                found = True    
-                break
-        if not found:
-            print("Contact not found")
+          #  if contact["name"].lower() == name.lower():
+               # print(f"Name: {contact['name']}")
+             #   found = True    
+                #break
+        #if not found:
+            #print("Contact not found")
