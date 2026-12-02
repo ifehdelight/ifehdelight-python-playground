@@ -52,10 +52,10 @@ while True:
                     break
                     
             if not found:
-                print("Contact not found. Search by phone no instead")
+                print("Contact not found.")
         
         elif s_choice == "2":
-            phone = input("Search a contact by phone: ")
+            phone = input("Search a contact by phone: ").strip()
             found = False
             for contact in contacts:
                 if contact["phone"] == phone:
