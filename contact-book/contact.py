@@ -37,3 +37,15 @@ while True:
         else:
             for contact in contacts:
                 print(f"{contact['name']} - {contact['phone']}")
+                
+    if choice == "3":
+        name = input("Search a contact by name: ")
+        found = False
+        for contact in contacts:
+            
+            if contact["name"].lower() == name.lower():
+                print(f"Name: {contact['name']}")
+                found = True    
+                break
+        if not found:
+            print("Contact not found")
