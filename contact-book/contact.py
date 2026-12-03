@@ -85,4 +85,14 @@ while True:
          
      
      
-     
+    if choice == "5":
+        name = input("Enter name of contact to delete: ")
+        found = False
+        for contact in contacts:
+            if contact["name"].lower() == name.lower():
+                contacts.remove(contact)
+                print("Contact deleted.")
+                found = True
+                break
+        if not found:
+            print("Contact not found")
