@@ -96,3 +96,6 @@ while True:
                 break
         if not found:
             print("Contact not found")
+            
+    else:
+        print("Invalid Option.")
