@@ -69,7 +69,7 @@ while True:
                 
 
     if choice == "4":
-        name = input("Enter number to update: ")
+        name = input("Enter name of contact to update: ")
         found = False
         for contact in contacts:
             if contact["name"].lower() == name.lower():
