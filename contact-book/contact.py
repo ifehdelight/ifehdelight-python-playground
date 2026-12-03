@@ -65,4 +65,21 @@ while True:
                 
             if not found:
                 print("Contact not found")
+                
+                
+
+    if choice == "4":
+        name = input("Enter number to update: ")
+        
+        for contact in contacts:
+            if contact["name"] == name:
+                new_name = input("Enter new name: ")
+                contact["name"] = new_name
+                print("Contact updated.")
+                
+            else:
+                print("Contact not found.")
+         
+     
+     
      
