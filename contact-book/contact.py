@@ -70,15 +70,18 @@ while True:
 
     if choice == "4":
         name = input("Enter number to update: ")
-        
+        found = False
         for contact in contacts:
-            if contact["name"] == name:
+            if contact["name"].lower() == name.lower():
                 new_name = input("Enter new name: ")
+                new_contact = input("Enter new contact: ")
                 contact["name"] = new_name
+                contact["phone"] = new_contact
+                found = True
                 print("Contact updated.")
                 
-            else:
-                print("Contact not found.")
+        if not found:
+             print("Contact not found.")
          
      
      
