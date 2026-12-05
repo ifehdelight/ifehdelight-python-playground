@@ -1,33 +1,3 @@
-
-import json
-import os
-
-FILE_NAME = "contacts.json"
-
-
-# Load contacts from JSON
-def load_contacts():
-    if not os.path.exists(FILE_NAME):
-        return []
-
-    try:
-        with open(FILE_NAME, "r") as file:
-            return json.load(file)
-    except (json.JSONDecodeError, OSError):
-        print("Could not load contacts. Starting with an empty list.")
-        return []
-
-
-# Save contacts to JSON
-def save_contacts(contacts):
-    try:
-        with open(FILE_NAME, "w") as file:
-            json.dump(contacts, file, indent=4)
-    except OSError:
-        print("Error saving contacts.")
-
-
-# Add contact
 def add_contact(contacts):
     name = input("Enter contact name: ").strip()
     phone = input("Enter contact phone number: ").strip()
@@ -50,7 +20,7 @@ def add_contact(contacts):
     print("Contact added.")
 
 
-# View contacts
+
 def view_contacts(contacts):
     if not contacts:
         print("No contacts found.")
@@ -63,7 +33,6 @@ def view_contacts(contacts):
         )
 
 
-# Search contact
 def search_contact(contacts):
     print("\n1. Search by name")
     print("2. Search by phone")
@@ -96,7 +65,6 @@ def search_contact(contacts):
         print("Contact not found.")
 
 
-# Update contact
 def update_contact(contacts):
     name = input("Enter name of contact to update: ").strip()
 
@@ -133,7 +101,6 @@ def update_contact(contacts):
         print("Contact not found.")
 
 
-# Delete contact
 def delete_contact(contacts):
     name = input("Enter name of contact to delete: ").strip()
 
@@ -153,7 +120,6 @@ def delete_contact(contacts):
         print("Contact not found.")
 
 
-# Main application
 def main():
     contacts = load_contacts()
 
