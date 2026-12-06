@@ -1,4 +1,3 @@
-
 import json
 import os
 
@@ -17,6 +16,22 @@ while True:
     print("7. Exit")
 
     choice = input("\nChoose an option: ")
+    
+    def add_expense():
+        name = input("Enter the name of the expense: ")
+        amount = input("Enter amount spent: ")
+        category = input("What category would you fit it in e.g Food, Transport, Health): ")
+        date = input("Enter date: ")
+        description = input("Enter description: ")
+        
+        expense = {
+            "id": len(expenses) + 1,
+            "name": name,
+            "amount": amount,
+            "category": category,
+            "description": description,
+            "date": date
+        }
 
     if choice == "1":
         pass
