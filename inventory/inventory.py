@@ -32,12 +32,19 @@ while True:
             "description": description,
             "date": date
         }
+        
+    def view_expenses(expenses):
+        if not expenses:
+            print("No expenses recorded.")
+            
+        for index, expense in enumerate(expenses, 1):
+            print(f"{index}. {expense['name']} - {expense['amount']} - {expense['category']} - {expense['date']}")
 
     if choice == "1":
-        pass
+        add_expense()
 
     elif choice == "2":
-        pass
+        view_expenses(expenses)
 
     elif choice == "3":
         pass
