@@ -24,21 +24,23 @@ while True:
         date = input("Enter date: ")
         description = input("Enter description: ")
         
-        expense = {
+        expenses.append({
             "id": len(expenses) + 1,
             "name": name,
             "amount": amount,
             "category": category,
             "description": description,
             "date": date
-        }
+        })
+        
+        print("Expense added.")
         
     def view_expenses(expenses):
         if not expenses:
             print("No expenses recorded.")
-            
-        for index, expense in enumerate(expenses, 1):
-            print(f"{index}. {expense['name']} - {expense['amount']} - {expense['category']} - {expense['date']}")
+        else:
+            for index, expense in   enumerate(expenses, 1):
+                print(f"{index}. {expense['name']} | {expense['amount']} | {expense['category']} | {expense['date']}")
             
     def search_expense(expenses):
         search_value = input("Enter name of expense to search: ").lower()
