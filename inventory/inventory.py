@@ -39,6 +39,17 @@ while True:
             
         for index, expense in enumerate(expenses, 1):
             print(f"{index}. {expense['name']} - {expense['amount']} - {expense['category']} - {expense['date']}")
+            
+    def search_expense(expenses):
+        search_value = input("Enter name of expense to search: ").lower()
+        found = False
+        
+        for expense in expenses:
+            if search_value in expense["name"]:
+                print(expense)
+                found = True
+        if not found:
+                print("No expense found.")
 
     if choice == "1":
         add_expense()
@@ -47,7 +58,7 @@ while True:
         view_expenses(expenses)
 
     elif choice == "3":
-        pass
+        search_expense(expenses)
 
     elif choice == "4":
         pass
