@@ -51,6 +51,9 @@ while True:
             for expense in found:
                 print(f"{expense['date']} | {expense['name']} | {expense['category']} | {expense['amount']}")
         
+    def calculate_total():
+        total = sum(expense["amount"] for expense in expenses)
+        print(f"Total spent: {total}.")
 
     if choice == "1":
         add_expense()
@@ -62,7 +65,7 @@ while True:
         search_expense(expenses)
 
     elif choice == "4":
-        pass
+        calculate_total()
 
     elif choice == "5":
         pass
