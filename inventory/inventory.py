@@ -54,6 +54,18 @@ while True:
     def calculate_total():
         total = sum(expense["amount"] for expense in expenses)
         print(f"Total spent: {total}.")
+        
+        
+    def summary(expenses):
+        if not expenses:
+            print("No expense recorded.")
+        else:
+            summary = {}
+            for expense in expenses:
+                summary[e["category"]] = summary.get(e["category"], 0) + e["amount"]
+            print("\n---CATEGORY SUMMARY---")
+            for cat, total in summary.items():
+                print(f"{cat}: {total}")
 
     if choice == "1":
         add_expense()
