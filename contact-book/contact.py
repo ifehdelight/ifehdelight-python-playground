@@ -1,3 +1,41 @@
+import json
+import os
+
+
+FILE_NAME = "contacts.json"
+
+
+def load_contacts():
+    if not os.path.exists(FILE_NAME):
+        return []
+
+    try:
+        with open(FILE_NAME, "r", encoding="utf-8") as file:
+            contacts = json.load(file)
+    except (OSError, json.JSONDecodeError):
+        print("Could not load saved contacts. Starting with an empty contact book.")
+        return []
+
+    if not isinstance(contacts, list) or any(
+        not isinstance(contact, dict)
+        or not isinstance(contact.get("name"), str)
+        or not isinstance(contact.get("phone"), str)
+        for contact in contacts
+    ):
+        print("Saved contact data is invalid. Starting with an empty contact book.")
+        return []
+
+    return contacts
+
+
+def save_contacts(contacts):
+    try:
+        with open(FILE_NAME, "w", encoding="utf-8") as file:
+            json.dump(contacts, file, indent=4)
+    except OSError:
+        print("Could not save contacts.")
+
+
 def add_contact(contacts):
     name = input("Enter contact name: ").strip()
     phone = input("Enter contact phone number: ").strip()

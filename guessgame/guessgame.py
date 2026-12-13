@@ -11,3 +11,4 @@ while True:
         print("Too low")
     else:
         print(f"You choose {guess}, the secret number is {secret_number}")
+        break
