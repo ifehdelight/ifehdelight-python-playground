@@ -1,31 +1,29 @@
 # Ifehdelight Python Playground
 
-A growing collection of small, hands-on Python projects. Each one explores practical programming fundamentals—from working with user input and control flow to list comprehensions and saving data to a file.
+A collection of small, hands-on Python projects for learning by building — each one practices a few fundamentals, from input and control flow to JSON file storage. Projects are added as concepts are learned.
 
 ## Projects
 
-| Project | Overview | Concepts explored | Main file |
-|---|---|---|---|
-| **Mini Calculator** | Accepts two numbers and reports their sum, difference, product, and quotient. Checks for division by zero. | Numeric input, arithmetic, conditionals | [`calculator.py`](calculator/calculator.py) |
-| **Contact Book** | A menu-driven contact list for adding and viewing contacts, and searching by name or phone number. Contacts are saved to `contacts.json` when the runtime supports file storage. | Lists of dictionaries, loops, functions, string handling, search logic, JSON file handling | [`contact.py`](contact-book/contact.py) |
-| **Even Number Filter** | Filters a sequence to display only its even values. | Lists, modulo operator, list comprehension | [`even.py`](evennumbers/even.py) |
-| **Number Guessing Game** | Generates a secret number from 1 to 20 and gives higher-or-lower hints until it is guessed. | `random`, loops, conditionals, input | [`guessgame.py`](guessgame/guessgame.py) |
-| **Password Generator** | Builds a password of a requested length from letters, digits, and punctuation. | Strings, `string` module, random selection, generator expressions | [`password.py`](password-generator/password.py) |
-| **Task Manager** | Provides a simple menu to add, view, and delete tasks, with an option to write them to a text file. | Lists and dictionaries, loops, menu-driven logic, list comprehension, file handling | [`task.py`](task-manager/task.py) |
+| Project | What it does | Concepts explored |
+|---|---|---|
+| [**Mini Calculator**](calculator/calculator.py) | Takes two numbers and reports their sum, difference, product, and quotient, with a check for division by zero. | Numeric input, arithmetic, conditionals |
+| [**Contact Book**](contact-book/contact.py) | Menu-driven contacts: add, view, search by name or phone, update, and delete. Saved to `contacts.json`, with duplicate-phone and empty-input checks. | Functions, lists of dicts, loops, JSON persistence, error handling |
+| [**Even Number Filter**](evennumbers/even.py) | Filters 1–10 to show only the even values. | Lists, modulo operator, list comprehension |
+| [**Expense Tracker**](inventory/inventory.py) | Menu-driven expenses (in `inventory/`): add, view, search by name/category, total spending, per-category summary, and delete by ID. Saved to `expenses.json`. | Functions, dicts, JSON persistence, aggregation, input validation |
+| [**Number Guessing Game**](guessgame/guessgame.py) | Picks a secret number from 1–20 and gives higher-or-lower hints until you guess it. | `random`, loops, conditionals, input |
+| [**Password Generator**](password-generator/password.py) | Builds a password of a requested length from letters, digits, and punctuation. | `string` module, `random.choice`, generator expressions |
+| [**Student Management**](student-management/portal.py) | Placeholder — `portal.py` is still empty. | — |
+| [**Task Manager**](task-manager/task.py) | Menu to add, view, and delete tasks, with an option to save them to `task.txt`. | Lists and dicts, loops, list comprehension, file writing |
 
-## Run a project
+## Running
 
-You need Python 3 installed. From the repository root, run any project with Python, for example:
+Requires Python 3. From the repository root:
 
 ```bash
-python calculator/calculator.py
+python3 calculator/calculator.py
 ```
 
-Replace the path with the main file for another project. On some systems, use `python3` instead of `python`.
-
-## About this repository
-
-This playground is a record of learning by building. Projects may grow over time as I practice Python concepts and add features.
+Swap in another project's main file (use `python` instead of `python3` if that's what your system uses). Projects that save data (`contacts.json`, `expenses.json`, `task.txt`) create those files in the directory you run them from.
 
 ## Author
 
